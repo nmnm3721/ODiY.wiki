@@ -1,1 +1,1 @@
-Odiy = Offers Destination in Your mind
+ODiY = Offers Destination in Your mind
